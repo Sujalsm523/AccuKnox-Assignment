@@ -1,0 +1,9 @@
+name,email
+Asha Patel,asha.patel@example.com
+Ravi Kumar,ravi.kumar@example.com
+Meera Shah,meera.shah@example.com
+Kabir Singh,kabir.singh@example.com
+Ravi Kumar,ravi.kumar@example.com
+Bad Email,not-an-email
+,missing.name@example.com
+Robert'); DROP TABLE users;--,evil@example.com
